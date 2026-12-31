@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrbitGuard 3D — Redirecting</title>
+    <style>
+      html, body {
+        margin: 0;
+        background-color: #03030d;
+        color: #f5effa;
+        font-family: system-ui, -apple-system, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+    </style>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var hash = window.location.hash || '';
+        var segments = path.split('/').filter(Boolean);
+        var isGithubProject = window.location.hostname.endsWith('.github.io') && segments.length >= 1;
+        var base = isGithubProject ? '/' + segments[0] + '/' : '/';
+        var target = window.location.origin + base + (hash || '#/tracking');
+        if (window.location.href !== target) {
+          window.location.replace(target);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to OrbitGuard 3D…</p>
+  </body>
+</html>

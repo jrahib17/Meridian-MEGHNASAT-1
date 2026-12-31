@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="background-color: #03030d; color: #f5effa;">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -21,8 +21,21 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background-color: #03030d;
+        color: #f5effa;
+      }
+    </style>
   </head>
-  <body>
+  <body style="margin: 0; background-color: #03030d; color: #f5effa;">
+    <noscript>
+      <div style="padding: 2rem; text-align: center; font-family: system-ui, sans-serif; color: #f5effa;">
+        OrbitGuard 3D requires JavaScript enabled to run the 3D simulation.
+      </div>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
